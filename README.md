@@ -4,7 +4,7 @@
 
 **Opteser** is a fast-paced 3D tactical first-person shooter inspired by classic Counter-Strike gameplay, built with **Godot 4** and **C# (.NET)**.
 
-# PLEASE, IF U WANNA TO MODIFICATE OUR GAME, NOTICE US IN OUR WEBSITE logicware.rf.gd
+# PLEASE, IF U WANNA TO MODIFICATE OUR GAME, NOTICE IN OUR WEBSITE logicware.rf.gd
 
 ### Features
 * Classic **T vs CT** round-based combat (bomb plant & defuse).
@@ -21,6 +21,8 @@ You can download the latest playable build in the **[Releases]** section of this
 ## Русский
 
 **Opteser** — это динамичный 3D тактический шутер от первого лица, вдохновлённый классическим геймплеем Counter-Strike, созданный на **Godot 4** и **C# (.NET)**.
+
+# ПОЖАЛУЙСТА, ЕСЛИ ВЫ ХОТИТЕ ИЗМЕНИТЬ НАШУ ИГРУ, ОПОВЕСТИТЕ НАС НА НАШЕМ САЙТЕ logicware.rf.gd
 
 ### Особенности
 * Классические раунды **T против CT** (установка и обезвреживание бомбы).
