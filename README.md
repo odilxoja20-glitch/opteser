@@ -4,6 +4,8 @@
 
 **Opteser** is a fast-paced 3D tactical first-person shooter inspired by classic Counter-Strike gameplay, built with **Godot 4** and **C# (.NET)**.
 
+# PLEASE, IF U WANNA TO MODIFICATE OUR GAME, NOTICE US IN OUR WEBSITE logicware.rf.gd
+
 ### Features
 * Classic **T vs CT** round-based combat (bomb plant & defuse).
 * Buy menu with iconic weapons: AK-47, M4A1, Galil, FAMAS, MP5, P90, M3, Desert Eagle, USP, Glock, and Dual Elites.
